@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yoel Benjamin</title>
+  <link rel="stylesheet" href="styles/landing.css">
+</head>
+<body>
+  <div class="landing">
+
+    <span class="landing-name">Yoel Benjamin</span>
+
+    <!-- Page transition overlay -->
+    <div class="page-transition" id="transition"></div>
+
+    <!-- Bottom-right scene -->
+    <div class="scene">
+
+      <!-- Greenery behind the hat -->
+      <svg class="greenery" width="420" height="350" viewBox="0 0 420 350">
+
+        <!-- Ground grass cluster - back layer -->
+        <g class="grass-group-alt">
+          <path class="grass-blade" d="M 380 350 Q 375 310 365 280" />
+          <path class="grass-blade-light" d="M 370 350 Q 368 305 378 270" />
+          <path class="grass-blade" d="M 360 350 Q 350 300 340 275" />
+        </g>
+
+        <g class="grass-group">
+          <path class="grass-blade" d="M 340 350 Q 335 315 320 290" />
+          <path class="grass-blade-light" d="M 350 350 Q 355 310 360 285" />
+          <path class="grass-blade" d="M 330 350 Q 320 305 310 285" />
+        </g>
+
+        <!-- Leafy plant - left side of scene -->
+        <g class="grass-group-alt">
+          <path class="leaf-dark" d="M 260 350 Q 250 310 230 290 Q 255 295 260 350 Z" />
+          <path class="leaf" d="M 265 350 Q 275 300 290 275 Q 270 300 265 350 Z" />
+          <path class="leaf-light" d="M 258 350 Q 240 320 225 310 Q 248 315 258 350 Z" />
+        </g>
+
+        <!-- More grass - right edge -->
+        <g class="grass-group">
+          <path class="grass-blade" d="M 400 350 Q 398 320 405 295" />
+          <path class="grass-blade-light" d="M 410 350 Q 412 315 420 290" />
+          <path class="grass-blade" d="M 395 350 Q 388 310 380 290" />
+        </g>
+
+        <!-- Small grass tufts near hat -->
+        <g class="grass-group-alt">
+          <path class="grass-blade-light" d="M 300 350 Q 295 330 288 318" />
+          <path class="grass-blade" d="M 308 350 Q 312 325 318 312" />
+        </g>
+
+        <!-- Small white flowers -->
+        <g transform="translate(245, 300)">
+          <circle class="flower-petal" cx="0" cy="-4" r="3" />
+          <circle class="flower-petal" cx="3.8" cy="-1.2" r="3" />
+          <circle class="flower-petal" cx="2.3" cy="3.2" r="3" />
+          <circle class="flower-petal" cx="-2.3" cy="3.2" r="3" />
+          <circle class="flower-petal" cx="-3.8" cy="-1.2" r="3" />
+          <circle class="flower-center" cx="0" cy="0" r="2.5" />
+        </g>
+
+        <g transform="translate(390, 298)">
+          <circle class="flower-petal" cx="0" cy="-3" r="2.5" />
+          <circle class="flower-petal" cx="2.9" cy="-0.9" r="2.5" />
+          <circle class="flower-petal" cx="1.8" cy="2.4" r="2.5" />
+          <circle class="flower-petal" cx="-1.8" cy="2.4" r="2.5" />
+          <circle class="flower-petal" cx="-2.9" cy="-0.9" r="2.5" />
+          <circle class="flower-center" cx="0" cy="0" r="2" />
+        </g>
+
+        <!-- Ground line -->
+        <path d="M 200 350 Q 300 342 420 348" stroke="#5B9A3C" stroke-width="3" fill="none" opacity="0.4" />
+
+      </svg>
+
+      <!-- Yellow hat -->
+      <svg class="hat-group" viewBox="0 0 220 160">
+        <!-- Shadow on ground -->
+        <ellipse class="hat-shadow" cx="110" cy="145" rx="80" ry="10" />
+
+        <!-- Hat brim - wide ellipse -->
+        <ellipse class="hat-brim" cx="110" cy="120" rx="100" ry="28" />
+
+        <!-- Hat crown -->
+        <path class="hat-crown" d="
+          M 60 120
+          Q 60 55, 110 50
+          Q 160 55, 160 120
+          Z
+        " />
+
+        <!-- Crown highlight -->
+        <path class="hat-crown-highlight" d="
+          M 75 110
+          Q 78 65, 110 60
+          Q 120 62, 128 70
+          Q 115 62, 90 72
+          Q 78 82, 75 110
+          Z
+        " />
+
+        <!-- Hat band -->
+        <rect class="hat-band" x="62" y="108" width="96" height="8" rx="2" />
+
+        <!-- Subtle texture lines on crown -->
+        <line x1="85" y1="70" x2="82" y2="108" stroke="#D4A843" stroke-width="0.5" opacity="0.3" />
+        <line x1="110" y1="52" x2="110" y2="108" stroke="#D4A843" stroke-width="0.5" opacity="0.3" />
+        <line x1="135" y1="70" x2="138" y2="108" stroke="#D4A843" stroke-width="0.5" opacity="0.3" />
+
+        <!-- Brim texture -->
+        <ellipse cx="110" cy="120" rx="85" ry="18" fill="none" stroke="#D4A843" stroke-width="0.5" opacity="0.25" />
+      </svg>
+
+      <span class="hint">click me</span>
+
+    </div>
+
+  </div>
+
+  <script>
+    const hatGroup = document.querySelector('.hat-group');
+    const transition = document.getElementById('transition');
+
+    hatGroup.addEventListener('click', () => {
+      transition.classList.add('active');
+
+      // Navigate after transition
+      setTimeout(() => {
+        // Replace with your portfolio destination
+        window.location.href = '09-dom.html';
+      }, 700);
+    });
+  </script>
+</body>
+</html>
